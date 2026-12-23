@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Kinora" parent="android:Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">#FF0E1014</item>
+        <item name="android:colorAccent">#FF8B7BFF</item>
+    </style>
+</resources>

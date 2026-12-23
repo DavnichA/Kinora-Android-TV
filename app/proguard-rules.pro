@@ -1,0 +1,11 @@
+# jcifs-ng finds its classes and cryptography by name
+-keep class jcifs.** { *; }
+-keep class org.bouncycastle.jcajce.provider.** { *; }
+-keep class org.bouncycastle.jce.provider.** { *; }
+-dontwarn javax.servlet.**
+-dontwarn javax.naming.**
+-dontwarn javax.security.auth.**
+-dontwarn org.ietf.jgss.**
+-dontwarn sun.security.**
+-dontwarn org.slf4j.**
+-dontwarn org.bouncycastle.**
